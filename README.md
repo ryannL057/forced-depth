@@ -2,25 +2,32 @@
 
 Ruian Lei and Zenglin Xu · ICAART 2027
 
-[Paper (PDF)](paper/paper.pdf) · [Supplement (PDF)](paper/supplement.pdf) · [Held-out protocol](protocol/PROTOCOL_FROZEN_HELDOUT_20261116.md)
+[Paper (PDF)](paper/paper.pdf) · [Supplement (PDF)](paper/supplement.pdf) · [Walk through one maze](examples/one_maze.ipynb)
 
-On the first held-out maze, an early-supervised Continuous Thought Machine gives the right route at tick 75 and a wrong one at tick 400. Across all 3,000 mazes, moving the training loss to later ticks raises accuracy at tick 400 by 75.6 percentage points. When each model can return an earlier route using a rule chosen on validation mazes, the late-supervised model trails the early one by 1.4 points.
+We fine-tuned the same Continuous Thought Machine (CTM) maze solver twice, applying the training loss at different ticks. Both models give the right route at tick 75 on the first held-out maze. At tick 400 only the late-supervised model still has it.
 
-![Held-out accuracy by depth for mazes, parity and both Ouro models. The dots mark the stopping depths and accuracies of the policies chosen on validation items.](paper/figure-1.png)
+[![Correctness at every tick for maze 1000. Both models are correct at tick 75. At tick 400 only the late-supervised model is correct.](examples/one_maze.png)](examples/one_maze.ipynb)
 
-Ouro-1.4B gives a reversal in the other direction. Compared with the unmodified checkpoint, early-supervised fine-tuning loses 11.1 points at loop 32 and gains 9.6 points under the selected policies.
+*Dark bands mark the ticks at which the whole route is correct. Open the notebook in Jupyter to try another maze or training seed.*
+
+Across 3,000 mazes, scoring tick 400 favors late supervision. When each model uses a rule chosen on validation mazes to decide which route to return, the early-supervised model solves more. We also tested a CTM on parity and two Ouro language models on ARC-Easy. [Figure 1](paper/figure-1.png)
 
 ## Reproduce the comparison
 
-Use Python 3.9 or later to score the saved model outputs on a CPU. From the repository root, run
+With Python 3.9 or later, run these commands from the repository root.
 
 ```bash
 python -m pip install -r requirements.txt
 python reproduce.py
 ```
 
-The script recovers each model's policy from the validation items. It prints held-out accuracy differences with 95% intervals from 10,000 bootstrap draws over items and paired training seeds.
+The script selects a rule for each model and training seed on validation data, then scores the held-out items on a CPU. Two rows from the output are shown here in percentage points, with paired 95% bootstrap intervals.
 
-`python reproduce.py --full` also rebuilds the coverage and retention analyses, the numerical table rows in the paper and Section S10, Figure 1 and Figure S1. Results go into `output/`.
+| Training change | Forced depth | Selected policy |
+| --- | ---: | ---: |
+| Mazes, late vs early | +75.6 [+73.1, +78.2] | −1.4 [−2.2, −0.6] |
+| Ouro-1.4B, early vs unmodified | −11.1 [−16.2, −6.0] | +9.6 [+6.5, +12.8] |
 
-[Data and worked example](data/README.md) · [Citation](CITATION.cff) · [License (Apache 2.0)](LICENSE)
+To redraw Figure 1 and Figure S1 from the saved estimates, run `python reproduce.py --figures`. To recompute the estimates, tables and figures from the per-item traces, run `python reproduce.py --full`. Results go into `output/`.
+
+[Data and validation diagnostic](data/README.md#before-training-another-model) · [Held-out protocol](protocol/PROTOCOL_FROZEN_HELDOUT_20261116.md) · [Citation](CITATION.cff) · [License](LICENSE)

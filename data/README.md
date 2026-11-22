@@ -8,19 +8,28 @@ Each file holds one comparison on one split. The validation examples determine a
 | `parity.npz` | 2,000 | 2,000 | 0, 1, 2 | 150 ticks | 800 ticks |
 | `ouro-1.4b.npz`, `ouro-2.6b.npz` | 512 | 520 | 20260821, 20260822, 20260823 | 32 loops | 32 loops |
 
-## One maze
+## Before training another model
 
-Maze 1000 is the first item in the held-out file. With training seed 42, the early-supervised model first finds its route at tick 65. From the repository root, you can inspect the same route at two later ticks.
+How much accuracy could a different output rule recover? The diagnostic in Section 3.6 needs only the current model and validation items. This example uses the unmodified CTM on 1,000 validation mazes. Run it from the repository root.
 
 ```python
 import numpy as np
 
-with np.load("data/heldout/mazes.npz") as run:
-    item = np.flatnonzero(run["item_ids"] == 1000).item()
-    correct = run["early_correct"][0, item]
+with np.load("data/validation/mazes.npz") as run:
+    correct = run["base_correct"][0]  # items × ticks, starting at tick 1
+    column = run["policy_names"].tolist().index("history@75")
+    read_tick = run["base_read_depth"][0, :, column]
 
-print(correct[[74, 399]].tolist())  # [True, False] at ticks 75 and 400
+at_400 = correct[:, 399].sum()
+by_400 = correct[:, :400].any(axis=1).sum()
+by_800 = correct.any(axis=1).sum()
+returned = correct[np.arange(len(correct)), read_tick - 1].sum()
+print(at_400, by_400, by_800, returned)  # 148 978 978 963
 ```
+
+At tick 400 the model solves 148 mazes. By then it has already given the correct route for 978. The difference of 830 mazes (83.0 points) bounds what any rule stopping by tick 400 could gain over reading tick 400 itself. Across all 800 ticks the model still finds 978 solutions, and its validation-selected rule returns 963. A training change that leaves coverage unchanged can therefore add at most 15 solves (1.5 points) on these items.
+
+To follow two fine-tuned models on a single held-out item, open the [maze walkthrough](../examples/one_maze.ipynb).
 
 ## Array layout
 
