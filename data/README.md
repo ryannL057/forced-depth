@@ -29,8 +29,6 @@ print(at_400, by_400, by_800, returned)  # 148 978 978 963
 
 At tick 400 the model solves 148 mazes. By then it has already given the correct route for 978. The difference of 830 mazes (83.0 points) bounds what any rule stopping by tick 400 could gain over reading tick 400 itself. Across all 800 ticks the model still finds 978 solutions, and its validation-selected rule returns 963. A training change that leaves coverage unchanged can therefore add at most 15 solves (1.5 points) on these items.
 
-To follow two fine-tuned models on a single held-out item, open the [maze walkthrough](../examples/one_maze.ipynb).
-
 ## Array layout
 
 The prefixes `base`, `early` and `late` denote the unmodified checkpoint and the two placements of the training loss. The base has one seed row. Early and late each have three, in the order above.
@@ -46,6 +44,8 @@ The prefixes `base`, `early` and `late` denote the unmodified checkpoint and the
 `terminal` returns the last output. The other rules return the highest-scoring output seen by the stopping depth. They use CTM certainty (`history`), the Ouro halting gate (`gate`), or the margin between the two highest option scores (`margin`). The maze evaluations recorded the selected tick directly. For parity and Ouro we took the first maximum of the saved scores up to each candidate depth. For example, `gate@8` executes eight loops even when it returns loop 3.
 
 To recover a policy's correctness, index the trajectory at its read depth minus one. Taking the maximum over the first *T* correctness entries gives the item's contribution to coverage at *T*.
+
+The maze notebook reads these arrays for one held-out item and plots the ticks at which each model gives the correct route. [Notebook](../examples/one_maze.ipynb) · [Sample plot](../examples/one_maze.png)
 
 The November 16 freeze manifest identifies the original evaluation programs by hash. Its three entries for the protocol, policy choices and checkpoint list are also in `protocol/SHA256SUMS` for local verification. The result files keep the names cited in Section S10. [Frozen policies](../protocol/FROZEN_POLICIES.json) · [Freeze manifest](../protocol/FREEZE.sha256) · [Result files](../paper/results)
 
