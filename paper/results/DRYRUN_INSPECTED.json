@@ -1,0 +1,602 @@
+{
+  "source": "inspected",
+  "replicates": 10000,
+  "rng_seed": 20261116,
+  "policies": "frozen on the inspected split; none selected on the scored split",
+  "interval": "95% percentile, crossed bootstrap over items and training seeds",
+  "families": {
+    "CTM matched": {
+      "n_items": 1000,
+      "training_seeds": [
+        42,
+        1042,
+        2042
+      ],
+      "forced_depth": 400,
+      "frozen_policy": {
+        "base": [
+          "history@75"
+        ],
+        "early": [
+          "terminal@75",
+          "history@75",
+          "history@75"
+        ],
+        "late": [
+          "history@75",
+          "history@75",
+          "terminal@75"
+        ]
+      },
+      "accuracy": {
+        "base": {
+          "frozen_policy_per_seed": [
+            0.963
+          ],
+          "frozen_policy": 0.963,
+          "forced_per_seed": [
+            0.148
+          ],
+          "forced": 0.148,
+          "coverage": 0.978,
+          "best_reselected_on_this_split": 0.963,
+          "winner_on_this_split": [
+            "history@75"
+          ]
+        },
+        "early": {
+          "frozen_policy_per_seed": [
+            0.944,
+            0.943,
+            0.951
+          ],
+          "frozen_policy": 0.946,
+          "forced_per_seed": [
+            0.157,
+            0.152,
+            0.144
+          ],
+          "forced": 0.151,
+          "coverage": 0.9677,
+          "best_reselected_on_this_split": 0.946,
+          "winner_on_this_split": [
+            "terminal@75",
+            "history@75",
+            "history@75"
+          ]
+        },
+        "late": {
+          "frozen_policy_per_seed": [
+            0.935,
+            0.928,
+            0.934
+          ],
+          "frozen_policy": 0.9323,
+          "forced_per_seed": [
+            0.894,
+            0.88,
+            0.893
+          ],
+          "forced": 0.889,
+          "coverage": 0.9587,
+          "best_reselected_on_this_split": 0.9323,
+          "winner_on_this_split": [
+            "history@75",
+            "history@75",
+            "terminal@75"
+          ]
+        }
+      },
+      "contrasts": {
+        "policy_late_minus_early": {
+          "estimate": -0.0137,
+          "ci95": [
+            -0.026,
+            -0.001
+          ],
+          "per_seed": [
+            -0.009,
+            -0.015,
+            -0.017
+          ]
+        },
+        "forced_late_minus_early": {
+          "estimate": 0.738,
+          "ci95": [
+            0.7097,
+            0.766
+          ],
+          "per_seed": [
+            0.737,
+            0.728,
+            0.749
+          ]
+        },
+        "policy_early_minus_base": {
+          "estimate": -0.017,
+          "ci95": [
+            -0.028,
+            -0.0067
+          ]
+        },
+        "forced_early_minus_base": {
+          "estimate": 0.003,
+          "ci95": [
+            -0.0133,
+            0.019
+          ]
+        },
+        "policy_late_minus_base": {
+          "estimate": -0.0307,
+          "ci95": [
+            -0.043,
+            -0.019
+          ]
+        },
+        "forced_late_minus_base": {
+          "estimate": 0.741,
+          "ci95": [
+            0.7123,
+            0.769
+          ]
+        },
+        "coverage_late_minus_early": {
+          "estimate": -0.009,
+          "ci95": [
+            -0.019,
+            0.001
+          ]
+        }
+      }
+    },
+    "Parity": {
+      "n_items": 2000,
+      "training_seeds": [
+        0,
+        1,
+        2
+      ],
+      "forced_depth": 150,
+      "frozen_policy": {
+        "base": [
+          "history@75"
+        ],
+        "early": [
+          "history@75",
+          "history@75",
+          "history@75"
+        ],
+        "late": [
+          "terminal@150",
+          "terminal@150",
+          "terminal@150"
+        ]
+      },
+      "accuracy": {
+        "base": {
+          "frozen_policy_per_seed": [
+            0.9995
+          ],
+          "frozen_policy": 0.9995,
+          "forced_per_seed": [
+            0.0005
+          ],
+          "forced": 0.0005,
+          "coverage": 0.9995,
+          "best_reselected_on_this_split": 0.9995,
+          "winner_on_this_split": [
+            "history@75"
+          ]
+        },
+        "early": {
+          "frozen_policy_per_seed": [
+            0.999,
+            0.9995,
+            0.999
+          ],
+          "frozen_policy": 0.9992,
+          "forced_per_seed": [
+            0.0,
+            0.0005,
+            0.0005
+          ],
+          "forced": 0.0003,
+          "coverage": 0.9997,
+          "best_reselected_on_this_split": 0.9992,
+          "winner_on_this_split": [
+            "history@75",
+            "history@75",
+            "history@75"
+          ]
+        },
+        "late": {
+          "frozen_policy_per_seed": [
+            0.964,
+            0.5795,
+            0.9645
+          ],
+          "frozen_policy": 0.836,
+          "forced_per_seed": [
+            0.964,
+            0.5795,
+            0.9645
+          ],
+          "forced": 0.836,
+          "coverage": 0.9757,
+          "best_reselected_on_this_split": 0.836,
+          "winner_on_this_split": [
+            "terminal@150",
+            "terminal@150",
+            "terminal@150"
+          ]
+        }
+      },
+      "contrasts": {
+        "policy_late_minus_early": {
+          "estimate": -0.1632,
+          "ci95": [
+            -0.4115,
+            -0.0297
+          ],
+          "per_seed": [
+            -0.035,
+            -0.42,
+            -0.0345
+          ]
+        },
+        "forced_late_minus_early": {
+          "estimate": 0.8357,
+          "ci95": [
+            0.5875,
+            0.9693
+          ],
+          "per_seed": [
+            0.964,
+            0.579,
+            0.964
+          ]
+        },
+        "policy_early_minus_base": {
+          "estimate": -0.0003,
+          "ci95": [
+            -0.0015,
+            0.0
+          ]
+        },
+        "forced_early_minus_base": {
+          "estimate": -0.0002,
+          "ci95": [
+            -0.0012,
+            0.0007
+          ]
+        },
+        "policy_late_minus_base": {
+          "estimate": -0.1635,
+          "ci95": [
+            -0.4115,
+            -0.03
+          ]
+        },
+        "forced_late_minus_base": {
+          "estimate": 0.8355,
+          "ci95": [
+            0.5875,
+            0.969
+          ]
+        },
+        "coverage_late_minus_early": {
+          "estimate": -0.024,
+          "ci95": [
+            -0.0565,
+            -0.0037
+          ]
+        }
+      }
+    },
+    "Ouro-1.4B": {
+      "n_items": 512,
+      "training_seeds": [
+        20260821,
+        20260822,
+        20260823
+      ],
+      "forced_depth": 32,
+      "frozen_policy": {
+        "base": [
+          "gate@8"
+        ],
+        "early": [
+          "terminal@4",
+          "terminal@4",
+          "terminal@4"
+        ],
+        "late": [
+          "terminal@8",
+          "terminal@4",
+          "terminal@4"
+        ]
+      },
+      "accuracy": {
+        "base": {
+          "frozen_policy_per_seed": [
+            0.7676
+          ],
+          "frozen_policy": 0.7676,
+          "forced_per_seed": [
+            0.5
+          ],
+          "forced": 0.5,
+          "coverage": 0.8789,
+          "best_reselected_on_this_split": 0.7676,
+          "winner_on_this_split": [
+            "gate@8"
+          ]
+        },
+        "early": {
+          "frozen_policy_per_seed": [
+            0.8613,
+            0.8516,
+            0.8613
+          ],
+          "frozen_policy": 0.8581,
+          "forced_per_seed": [
+            0.4531,
+            0.3965,
+            0.4277
+          ],
+          "forced": 0.4258,
+          "coverage": 0.9583,
+          "best_reselected_on_this_split": 0.8581,
+          "winner_on_this_split": [
+            "terminal@4",
+            "terminal@4",
+            "terminal@4"
+          ]
+        },
+        "late": {
+          "frozen_policy_per_seed": [
+            0.8457,
+            0.8574,
+            0.8594
+          ],
+          "frozen_policy": 0.8542,
+          "forced_per_seed": [
+            0.8164,
+            0.793,
+            0.8164
+          ],
+          "forced": 0.8086,
+          "coverage": 0.9258,
+          "best_reselected_on_this_split": 0.8542,
+          "winner_on_this_split": [
+            "terminal@8",
+            "terminal@4",
+            "terminal@4"
+          ]
+        }
+      },
+      "contrasts": {
+        "policy_late_minus_early": {
+          "estimate": -0.0039,
+          "ci95": [
+            -0.0234,
+            0.015
+          ],
+          "per_seed": [
+            -0.0156,
+            0.0059,
+            -0.002
+          ]
+        },
+        "forced_late_minus_early": {
+          "estimate": 0.3828,
+          "ci95": [
+            0.3372,
+            0.4277
+          ],
+          "per_seed": [
+            0.3633,
+            0.3965,
+            0.3887
+          ]
+        },
+        "policy_early_minus_base": {
+          "estimate": 0.0905,
+          "ci95": [
+            0.0579,
+            0.123
+          ]
+        },
+        "forced_early_minus_base": {
+          "estimate": -0.0742,
+          "ci95": [
+            -0.1302,
+            -0.0182
+          ]
+        },
+        "policy_late_minus_base": {
+          "estimate": 0.0866,
+          "ci95": [
+            0.0553,
+            0.1178
+          ]
+        },
+        "forced_late_minus_base": {
+          "estimate": 0.3086,
+          "ci95": [
+            0.2611,
+            0.3561
+          ]
+        },
+        "coverage_late_minus_early": {
+          "estimate": -0.0326,
+          "ci95": [
+            -0.0488,
+            -0.0176
+          ]
+        }
+      }
+    },
+    "Ouro-2.6B": {
+      "n_items": 512,
+      "training_seeds": [
+        20260821,
+        20260822,
+        20260823
+      ],
+      "forced_depth": 32,
+      "frozen_policy": {
+        "base": [
+          "gate@8"
+        ],
+        "early": [
+          "terminal@4",
+          "terminal@4",
+          "gate@8"
+        ],
+        "late": [
+          "gate@8",
+          "gate@8",
+          "terminal@8"
+        ]
+      },
+      "accuracy": {
+        "base": {
+          "frozen_policy_per_seed": [
+            0.8066
+          ],
+          "frozen_policy": 0.8066,
+          "forced_per_seed": [
+            0.543
+          ],
+          "forced": 0.543,
+          "coverage": 0.9043,
+          "best_reselected_on_this_split": 0.8066,
+          "winner_on_this_split": [
+            "gate@8"
+          ]
+        },
+        "early": {
+          "frozen_policy_per_seed": [
+            0.8867,
+            0.8965,
+            0.9043
+          ],
+          "frozen_policy": 0.8958,
+          "forced_per_seed": [
+            0.7637,
+            0.7129,
+            0.7109
+          ],
+          "forced": 0.7292,
+          "coverage": 0.9544,
+          "best_reselected_on_this_split": 0.8958,
+          "winner_on_this_split": [
+            "terminal@4",
+            "terminal@4",
+            "gate@8"
+          ]
+        },
+        "late": {
+          "frozen_policy_per_seed": [
+            0.8887,
+            0.8945,
+            0.8887
+          ],
+          "frozen_policy": 0.8906,
+          "forced_per_seed": [
+            0.8477,
+            0.8477,
+            0.8398
+          ],
+          "forced": 0.8451,
+          "coverage": 0.9368,
+          "best_reselected_on_this_split": 0.8906,
+          "winner_on_this_split": [
+            "gate@8",
+            "gate@8",
+            "terminal@8"
+          ]
+        }
+      },
+      "contrasts": {
+        "policy_late_minus_early": {
+          "estimate": -0.0052,
+          "ci95": [
+            -0.0215,
+            0.0124
+          ],
+          "per_seed": [
+            0.002,
+            -0.002,
+            -0.0156
+          ]
+        },
+        "forced_late_minus_early": {
+          "estimate": 0.1159,
+          "ci95": [
+            0.0749,
+            0.1562
+          ],
+          "per_seed": [
+            0.084,
+            0.1348,
+            0.1289
+          ]
+        },
+        "policy_early_minus_base": {
+          "estimate": 0.0892,
+          "ci95": [
+            0.0592,
+            0.1198
+          ]
+        },
+        "forced_early_minus_base": {
+          "estimate": 0.1862,
+          "ci95": [
+            0.1348,
+            0.2402
+          ]
+        },
+        "policy_late_minus_base": {
+          "estimate": 0.084,
+          "ci95": [
+            0.0553,
+            0.1139
+          ]
+        },
+        "forced_late_minus_base": {
+          "estimate": 0.3021,
+          "ci95": [
+            0.2578,
+            0.3483
+          ]
+        },
+        "coverage_late_minus_early": {
+          "estimate": -0.0176,
+          "ci95": [
+            -0.0365,
+            0.0007
+          ]
+        }
+      }
+    }
+  },
+  "predictions": {
+    "P1_forced_gain_positive": {
+      "CTM matched": true,
+      "Parity": true,
+      "Ouro-1.4B": true,
+      "Ouro-2.6B": true
+    },
+    "P2_policy_interval_below_zero": {
+      "CTM matched": true,
+      "Parity": true
+    },
+    "P3_policy_interval_not_above_zero": {
+      "Ouro-1.4B": true,
+      "Ouro-2.6B": true
+    },
+    "P4_ouro14_early_reversal": true
+  }
+}

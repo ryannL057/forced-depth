@@ -1,0 +1,1129 @@
+{
+  "status": "post hoc; not part of the frozen protocol",
+  "replicates": 200000,
+  "rng_seed": 20261117,
+  "families": {
+    "CTM matched": {
+      "n_items": 3000,
+      "contrasts": {
+        "forced_early_minus_base": {
+          "estimate": 0.002778,
+          "ci95_frozen_run": [
+            -0.009222,
+            0.014
+          ],
+          "ci95_frozen_run_as_stored": [
+            -0.0092,
+            0.014
+          ],
+          "ci95_this_run": [
+            -0.009222,
+            0.014
+          ],
+          "bonferroni24": [
+            -0.016333,
+            0.019667
+          ],
+          "bonferroni8": [
+            -0.014223,
+            0.018
+          ],
+          "validation_estimate": 0.003,
+          "validation_ci95": [
+            -0.0133,
+            0.019
+          ]
+        },
+        "policy_early_minus_base": {
+          "estimate": -0.023667,
+          "ci95_frozen_run": [
+            -0.029667,
+            -0.017667
+          ],
+          "ci95_frozen_run_as_stored": [
+            -0.0297,
+            -0.0177
+          ],
+          "ci95_this_run": [
+            -0.029889,
+            -0.017667
+          ],
+          "bonferroni24": [
+            -0.033852,
+            -0.014
+          ],
+          "bonferroni8": [
+            -0.032444,
+            -0.015222
+          ],
+          "validation_estimate": -0.017,
+          "validation_ci95": [
+            -0.028,
+            -0.0067
+          ]
+        },
+        "forced_late_minus_base": {
+          "estimate": 0.758778,
+          "ci95_frozen_run": [
+            0.738444,
+            0.779
+          ],
+          "ci95_frozen_run_as_stored": [
+            0.7384,
+            0.779
+          ],
+          "ci95_this_run": [
+            0.738778,
+            0.778333
+          ],
+          "bonferroni24": [
+            0.727222,
+            0.789
+          ],
+          "bonferroni8": [
+            0.730667,
+            0.785778
+          ],
+          "validation_estimate": 0.741,
+          "validation_ci95": [
+            0.7123,
+            0.769
+          ]
+        },
+        "policy_late_minus_base": {
+          "estimate": -0.037444,
+          "ci95_frozen_run": [
+            -0.046111,
+            -0.029
+          ],
+          "ci95_frozen_run_as_stored": [
+            -0.0461,
+            -0.029
+          ],
+          "ci95_this_run": [
+            -0.046222,
+            -0.029
+          ],
+          "bonferroni24": [
+            -0.051667,
+            -0.024333
+          ],
+          "bonferroni8": [
+            -0.05,
+            -0.025667
+          ],
+          "validation_estimate": -0.0307,
+          "validation_ci95": [
+            -0.043,
+            -0.019
+          ]
+        },
+        "forced_late_minus_early": {
+          "estimate": 0.756,
+          "ci95_frozen_run": [
+            0.730667,
+            0.782333
+          ],
+          "ci95_frozen_run_as_stored": [
+            0.7307,
+            0.7823
+          ],
+          "ci95_this_run": [
+            0.731,
+            0.781667
+          ],
+          "bonferroni24": [
+            0.718,
+            0.794667
+          ],
+          "bonferroni8": [
+            0.721667,
+            0.791
+          ],
+          "validation_estimate": 0.738,
+          "validation_ci95": [
+            0.7097,
+            0.766
+          ]
+        },
+        "policy_late_minus_early": {
+          "estimate": -0.013778,
+          "ci95_frozen_run": [
+            -0.022333,
+            -0.005553
+          ],
+          "ci95_frozen_run_as_stored": [
+            -0.0223,
+            -0.0056
+          ],
+          "ci95_this_run": [
+            -0.022222,
+            -0.005667
+          ],
+          "bonferroni24": [
+            -0.028333,
+            -0.000333
+          ],
+          "bonferroni8": [
+            -0.026333,
+            -0.002
+          ],
+          "validation_estimate": -0.0137,
+          "validation_ci95": [
+            -0.026,
+            -0.001
+          ]
+        }
+      },
+      "split_at_forced_depth": {
+        "T": 400,
+        "coverage_at_T": {
+          "base": 0.980333,
+          "early": 0.963222,
+          "late": 0.953333
+        },
+        "retention_at_T": {
+          "base": 0.134988,
+          "early": 0.140286,
+          "late": 0.934699
+        },
+        "forced_difference": 0.756,
+        "coverage_term": -0.00532,
+        "retention_term": 0.76132,
+        "coverage_difference_at_T": -0.009889,
+        "coverage_difference_at_T_per_seed": [
+          -0.012667,
+          -0.012,
+          -0.005
+        ]
+      },
+      "ceiling": {
+        "coverage_deepest": {
+          "base": 0.980333,
+          "early": 0.963222,
+          "late": 0.953778
+        },
+        "coverage_difference_deepest": -0.009444,
+        "coverage_difference_deepest_per_seed": [
+          -0.012,
+          -0.011333,
+          -0.005
+        ],
+        "coverage_difference_deepest_ci95": [
+          -0.016444,
+          -0.002889
+        ],
+        "U_early": 0.023222,
+        "upper_bound": 0.013778,
+        "policy_difference": -0.013778,
+        "u_early_policy_minus_forced": 0.804889
+      },
+      "unreturned_coverage": {
+        "G": {
+          "early": 0.023222,
+          "late": 0.027556
+        },
+        "difference_late_minus_early": 0.004333,
+        "per_seed": [
+          -0.001,
+          0.007667,
+          0.006333
+        ],
+        "ci95": [
+          -0.002778,
+          0.011
+        ],
+        "policy_difference_equals_dC_minus_dG": true
+      },
+      "accuracy": {
+        "base": {
+          "policy": 0.963667,
+          "forced": 0.132333,
+          "policy_per_seed": [
+            0.963667
+          ],
+          "forced_per_seed": [
+            0.132333
+          ]
+        },
+        "early": {
+          "policy": 0.94,
+          "forced": 0.135111,
+          "policy_per_seed": [
+            0.938667,
+            0.939333,
+            0.942
+          ],
+          "forced_per_seed": [
+            0.138,
+            0.142333,
+            0.125
+          ]
+        },
+        "late": {
+          "policy": 0.926222,
+          "forced": 0.891111,
+          "policy_per_seed": [
+            0.927667,
+            0.920333,
+            0.930667
+          ],
+          "forced_per_seed": [
+            0.891667,
+            0.877333,
+            0.904333
+          ]
+        }
+      }
+    },
+    "Parity": {
+      "n_items": 2000,
+      "contrasts": {
+        "forced_early_minus_base": {
+          "estimate": 0.001,
+          "ci95_frozen_run": [
+            0.0,
+            0.002667
+          ],
+          "ci95_frozen_run_as_stored": [
+            0.0,
+            0.0027
+          ],
+          "ci95_this_run": [
+            0.0,
+            0.0025
+          ],
+          "bonferroni24": [
+            0.0,
+            0.004
+          ],
+          "bonferroni8": [
+            0.0,
+            0.0035
+          ],
+          "validation_estimate": -0.0002,
+          "validation_ci95": [
+            -0.0012,
+            0.0007
+          ]
+        },
+        "policy_early_minus_base": {
+          "estimate": -0.000333,
+          "ci95_frozen_run": [
+            -0.002,
+            0.001333
+          ],
+          "ci95_frozen_run_as_stored": [
+            -0.002,
+            0.0013
+          ],
+          "ci95_this_run": [
+            -0.002,
+            0.001333
+          ],
+          "bonferroni24": [
+            -0.003167,
+            0.0025
+          ],
+          "bonferroni8": [
+            -0.002833,
+            0.002167
+          ],
+          "validation_estimate": -0.0003,
+          "validation_ci95": [
+            -0.0015,
+            0.0
+          ]
+        },
+        "forced_late_minus_base": {
+          "estimate": 0.844667,
+          "ci95_frozen_run": [
+            0.611,
+            0.970167
+          ],
+          "ci95_frozen_run_as_stored": [
+            0.611,
+            0.9702
+          ],
+          "ci95_this_run": [
+            0.61,
+            0.97
+          ],
+          "bonferroni24": [
+            0.5845,
+            0.975
+          ],
+          "bonferroni8": [
+            0.59,
+            0.9735
+          ],
+          "validation_estimate": 0.8355,
+          "validation_ci95": [
+            0.5875,
+            0.969
+          ]
+        },
+        "policy_late_minus_base": {
+          "estimate": -0.153333,
+          "ci95_frozen_run": [
+            -0.387012,
+            -0.028
+          ],
+          "ci95_frozen_run_as_stored": [
+            -0.387,
+            -0.028
+          ],
+          "ci95_this_run": [
+            -0.388,
+            -0.028167
+          ],
+          "bonferroni24": [
+            -0.4135,
+            -0.023333
+          ],
+          "bonferroni8": [
+            -0.408,
+            -0.024667
+          ],
+          "validation_estimate": -0.1635,
+          "validation_ci95": [
+            -0.4115,
+            -0.03
+          ]
+        },
+        "forced_late_minus_early": {
+          "estimate": 0.843667,
+          "ci95_frozen_run": [
+            0.6095,
+            0.969667
+          ],
+          "ci95_frozen_run_as_stored": [
+            0.6095,
+            0.9697
+          ],
+          "ci95_this_run": [
+            0.6085,
+            0.9695
+          ],
+          "bonferroni24": [
+            0.583,
+            0.9745
+          ],
+          "bonferroni8": [
+            0.5885,
+            0.973
+          ],
+          "validation_estimate": 0.8357,
+          "validation_ci95": [
+            0.5875,
+            0.9693
+          ]
+        },
+        "policy_late_minus_early": {
+          "estimate": -0.153,
+          "ci95_frozen_run": [
+            -0.387,
+            -0.027329
+          ],
+          "ci95_frozen_run_as_stored": [
+            -0.387,
+            -0.0273
+          ],
+          "ci95_this_run": [
+            -0.388,
+            -0.0275
+          ],
+          "bonferroni24": [
+            -0.4135,
+            -0.022667
+          ],
+          "bonferroni8": [
+            -0.408,
+            -0.024
+          ],
+          "validation_estimate": -0.1632,
+          "validation_ci95": [
+            -0.4115,
+            -0.0297
+          ]
+        }
+      },
+      "split_at_forced_depth": {
+        "T": 150,
+        "coverage_at_T": {
+          "base": 0.9995,
+          "early": 0.9995,
+          "late": 0.968333
+        },
+        "retention_at_T": {
+          "base": 0.0,
+          "early": 0.001001,
+          "late": 0.866548
+        },
+        "forced_difference": 0.843667,
+        "coverage_term": -0.010747,
+        "retention_term": 0.854413,
+        "coverage_difference_at_T": -0.031167,
+        "coverage_difference_at_T_per_seed": [
+          -0.0045,
+          -0.0855,
+          -0.0035
+        ]
+      },
+      "ceiling": {
+        "coverage_deepest": {
+          "base": 0.9995,
+          "early": 0.9995,
+          "late": 0.977833
+        },
+        "coverage_difference_deepest": -0.021667,
+        "coverage_difference_deepest_per_seed": [
+          -0.004,
+          -0.0575,
+          -0.0035
+        ],
+        "coverage_difference_deepest_ci95": [
+          -0.054,
+          -0.002
+        ],
+        "U_early": 0.001833,
+        "upper_bound": -0.019833,
+        "policy_difference": -0.153,
+        "u_early_policy_minus_forced": 0.996667
+      },
+      "unreturned_coverage": {
+        "G": {
+          "early": 0.001833,
+          "late": 0.133167
+        },
+        "difference_late_minus_early": 0.131333,
+        "per_seed": [
+          0.0305,
+          0.3355,
+          0.028
+        ],
+        "ci95": [
+          0.024,
+          0.331
+        ],
+        "policy_difference_equals_dC_minus_dG": true
+      },
+      "accuracy": {
+        "base": {
+          "policy": 0.998,
+          "forced": 0.0,
+          "policy_per_seed": [
+            0.998
+          ],
+          "forced_per_seed": [
+            0.0
+          ]
+        },
+        "early": {
+          "policy": 0.997667,
+          "forced": 0.001,
+          "policy_per_seed": [
+            0.9975,
+            0.998,
+            0.9975
+          ],
+          "forced_per_seed": [
+            0.001,
+            0.0015,
+            0.0005
+          ]
+        },
+        "late": {
+          "policy": 0.844667,
+          "forced": 0.844667,
+          "policy_per_seed": [
+            0.963,
+            0.605,
+            0.966
+          ],
+          "forced_per_seed": [
+            0.963,
+            0.605,
+            0.966
+          ]
+        }
+      }
+    },
+    "Ouro-1.4B": {
+      "n_items": 520,
+      "contrasts": {
+        "forced_early_minus_base": {
+          "estimate": -0.110897,
+          "ci95_frozen_run": [
+            -0.161538,
+            -0.060256
+          ],
+          "ci95_frozen_run_as_stored": [
+            -0.1615,
+            -0.0603
+          ],
+          "ci95_this_run": [
+            -0.161538,
+            -0.059615
+          ],
+          "bonferroni24": [
+            -0.192308,
+            -0.029487
+          ],
+          "bonferroni8": [
+            -0.182051,
+            -0.039103
+          ],
+          "validation_estimate": -0.0742,
+          "validation_ci95": [
+            -0.1302,
+            -0.0182
+          ]
+        },
+        "policy_early_minus_base": {
+          "estimate": 0.096154,
+          "ci95_frozen_run": [
+            0.064744,
+            0.128205
+          ],
+          "ci95_frozen_run_as_stored": [
+            0.0647,
+            0.1282
+          ],
+          "ci95_this_run": [
+            0.064744,
+            0.128205
+          ],
+          "bonferroni24": [
+            0.047436,
+            0.146154
+          ],
+          "bonferroni8": [
+            0.053205,
+            0.141026
+          ],
+          "validation_estimate": 0.0905,
+          "validation_ci95": [
+            0.0579,
+            0.123
+          ]
+        },
+        "forced_late_minus_base": {
+          "estimate": 0.285256,
+          "ci95_frozen_run": [
+            0.236538,
+            0.333974
+          ],
+          "ci95_frozen_run_as_stored": [
+            0.2365,
+            0.334
+          ],
+          "ci95_this_run": [
+            0.236538,
+            0.333974
+          ],
+          "bonferroni24": [
+            0.208333,
+            0.360256
+          ],
+          "bonferroni8": [
+            0.217308,
+            0.352564
+          ],
+          "validation_estimate": 0.3086,
+          "validation_ci95": [
+            0.2611,
+            0.3561
+          ]
+        },
+        "policy_late_minus_base": {
+          "estimate": 0.096795,
+          "ci95_frozen_run": [
+            0.064744,
+            0.128846
+          ],
+          "ci95_frozen_run_as_stored": [
+            0.0647,
+            0.1288
+          ],
+          "ci95_this_run": [
+            0.064744,
+            0.128846
+          ],
+          "bonferroni24": [
+            0.047436,
+            0.148718
+          ],
+          "bonferroni8": [
+            0.052564,
+            0.142308
+          ],
+          "validation_estimate": 0.0866,
+          "validation_ci95": [
+            0.0553,
+            0.1178
+          ]
+        },
+        "forced_late_minus_early": {
+          "estimate": 0.396154,
+          "ci95_frozen_run": [
+            0.351923,
+            0.439744
+          ],
+          "ci95_frozen_run_as_stored": [
+            0.3519,
+            0.4397
+          ],
+          "ci95_this_run": [
+            0.351282,
+            0.440385
+          ],
+          "bonferroni24": [
+            0.323077,
+            0.466667
+          ],
+          "bonferroni8": [
+            0.332692,
+            0.458333
+          ],
+          "validation_estimate": 0.3828,
+          "validation_ci95": [
+            0.3372,
+            0.4277
+          ]
+        },
+        "policy_late_minus_early": {
+          "estimate": 0.000641,
+          "ci95_frozen_run": [
+            -0.019231,
+            0.019872
+          ],
+          "ci95_frozen_run_as_stored": [
+            -0.0192,
+            0.0199
+          ],
+          "ci95_this_run": [
+            -0.019231,
+            0.020513
+          ],
+          "bonferroni24": [
+            -0.032692,
+            0.032692
+          ],
+          "bonferroni8": [
+            -0.028205,
+            0.028846
+          ],
+          "validation_estimate": -0.0039,
+          "validation_ci95": [
+            -0.0234,
+            0.015
+          ]
+        }
+      },
+      "split_at_forced_depth": {
+        "T": 32,
+        "coverage_at_T": {
+          "base": 0.886538,
+          "early": 0.955769,
+          "late": 0.934615
+        },
+        "retention_at_T": {
+          "base": 0.574837,
+          "early": 0.417164,
+          "late": 0.850448
+        },
+        "forced_difference": 0.396154,
+        "coverage_term": -0.013367,
+        "retention_term": 0.409521,
+        "coverage_difference_at_T": -0.021154,
+        "coverage_difference_at_T_per_seed": [
+          -0.017308,
+          -0.025,
+          -0.021154
+        ]
+      },
+      "ceiling": {
+        "coverage_deepest": {
+          "base": 0.886538,
+          "early": 0.955769,
+          "late": 0.934615
+        },
+        "coverage_difference_deepest": -0.021154,
+        "coverage_difference_deepest_per_seed": [
+          -0.017308,
+          -0.025,
+          -0.021154
+        ],
+        "coverage_difference_deepest_ci95": [
+          -0.036538,
+          -0.00641
+        ],
+        "U_early": 0.101923,
+        "upper_bound": 0.080769,
+        "policy_difference": 0.000641,
+        "u_early_policy_minus_forced": 0.455128
+      },
+      "unreturned_coverage": {
+        "G": {
+          "early": 0.101923,
+          "late": 0.080128
+        },
+        "difference_late_minus_early": -0.021795,
+        "per_seed": [
+          -0.013462,
+          -0.017308,
+          -0.034615
+        ],
+        "ci95": [
+          -0.044231,
+          0.0
+        ],
+        "policy_difference_equals_dC_minus_dG": true
+      },
+      "accuracy": {
+        "base": {
+          "policy": 0.757692,
+          "forced": 0.509615,
+          "policy_per_seed": [
+            0.757692
+          ],
+          "forced_per_seed": [
+            0.509615
+          ]
+        },
+        "early": {
+          "policy": 0.853846,
+          "forced": 0.398718,
+          "policy_per_seed": [
+            0.853846,
+            0.857692,
+            0.85
+          ],
+          "forced_per_seed": [
+            0.405769,
+            0.375,
+            0.415385
+          ]
+        },
+        "late": {
+          "policy": 0.854487,
+          "forced": 0.794872,
+          "policy_per_seed": [
+            0.85,
+            0.85,
+            0.863462
+          ],
+          "forced_per_seed": [
+            0.809615,
+            0.776923,
+            0.798077
+          ]
+        }
+      }
+    },
+    "Ouro-2.6B": {
+      "n_items": 520,
+      "contrasts": {
+        "forced_early_minus_base": {
+          "estimate": 0.212821,
+          "ci95_frozen_run": [
+            0.166026,
+            0.260256
+          ],
+          "ci95_frozen_run_as_stored": [
+            0.166,
+            0.2603
+          ],
+          "ci95_this_run": [
+            0.164744,
+            0.260897
+          ],
+          "bonferroni24": [
+            0.136538,
+            0.287608
+          ],
+          "bonferroni8": [
+            0.145513,
+            0.279487
+          ],
+          "validation_estimate": 0.1862,
+          "validation_ci95": [
+            0.1348,
+            0.2402
+          ]
+        },
+        "policy_early_minus_base": {
+          "estimate": 0.123077,
+          "ci95_frozen_run": [
+            0.090385,
+            0.157051
+          ],
+          "ci95_frozen_run_as_stored": [
+            0.0904,
+            0.1571
+          ],
+          "ci95_this_run": [
+            0.091026,
+            0.155769
+          ],
+          "bonferroni24": [
+            0.073077,
+            0.175641
+          ],
+          "bonferroni8": [
+            0.078205,
+            0.169231
+          ],
+          "validation_estimate": 0.0892,
+          "validation_ci95": [
+            0.0592,
+            0.1198
+          ]
+        },
+        "forced_late_minus_base": {
+          "estimate": 0.330769,
+          "ci95_frozen_run": [
+            0.284615,
+            0.378205
+          ],
+          "ci95_frozen_run_as_stored": [
+            0.2846,
+            0.3782
+          ],
+          "ci95_this_run": [
+            0.283974,
+            0.377564
+          ],
+          "bonferroni24": [
+            0.25641,
+            0.403846
+          ],
+          "bonferroni8": [
+            0.265385,
+            0.395513
+          ],
+          "validation_estimate": 0.3021,
+          "validation_ci95": [
+            0.2578,
+            0.3483
+          ]
+        },
+        "policy_late_minus_base": {
+          "estimate": 0.119231,
+          "ci95_frozen_run": [
+            0.089728,
+            0.150641
+          ],
+          "ci95_frozen_run_as_stored": [
+            0.0897,
+            0.1506
+          ],
+          "ci95_this_run": [
+            0.089103,
+            0.15
+          ],
+          "bonferroni24": [
+            0.073077,
+            0.169231
+          ],
+          "bonferroni8": [
+            0.077564,
+            0.163462
+          ],
+          "validation_estimate": 0.084,
+          "validation_ci95": [
+            0.0553,
+            0.1139
+          ]
+        },
+        "forced_late_minus_early": {
+          "estimate": 0.117949,
+          "ci95_frozen_run": [
+            0.08141,
+            0.15641
+          ],
+          "ci95_frozen_run_as_stored": [
+            0.0814,
+            0.1564
+          ],
+          "ci95_this_run": [
+            0.080769,
+            0.157692
+          ],
+          "bonferroni24": [
+            0.059615,
+            0.184615
+          ],
+          "bonferroni8": [
+            0.066026,
+            0.176282
+          ],
+          "validation_estimate": 0.1159,
+          "validation_ci95": [
+            0.0749,
+            0.1562
+          ]
+        },
+        "policy_late_minus_early": {
+          "estimate": -0.003846,
+          "ci95_frozen_run": [
+            -0.020513,
+            0.011538
+          ],
+          "ci95_frozen_run_as_stored": [
+            -0.0205,
+            0.0115
+          ],
+          "ci95_this_run": [
+            -0.019872,
+            0.012179
+          ],
+          "bonferroni24": [
+            -0.030769,
+            0.021795
+          ],
+          "bonferroni8": [
+            -0.026923,
+            0.019231
+          ],
+          "validation_estimate": -0.0052,
+          "validation_ci95": [
+            -0.0215,
+            0.0124
+          ]
+        }
+      },
+      "split_at_forced_depth": {
+        "T": 32,
+        "coverage_at_T": {
+          "base": 0.905769,
+          "early": 0.950641,
+          "late": 0.937179
+        },
+        "retention_at_T": {
+          "base": 0.585987,
+          "early": 0.782299,
+          "late": 0.919295
+        },
+        "forced_difference": 0.117949,
+        "coverage_term": -0.011418,
+        "retention_term": 0.129367,
+        "coverage_difference_at_T": -0.013462,
+        "coverage_difference_at_T_per_seed": [
+          -0.011538,
+          -0.007692,
+          -0.021154
+        ]
+      },
+      "ceiling": {
+        "coverage_deepest": {
+          "base": 0.905769,
+          "early": 0.950641,
+          "late": 0.937179
+        },
+        "coverage_difference_deepest": -0.013462,
+        "coverage_difference_deepest_per_seed": [
+          -0.011538,
+          -0.007692,
+          -0.021154
+        ],
+        "coverage_difference_deepest_ci95": [
+          -0.028205,
+          0.0
+        ],
+        "U_early": 0.054487,
+        "upper_bound": 0.041026,
+        "policy_difference": -0.003846,
+        "u_early_policy_minus_forced": 0.152564
+      },
+      "unreturned_coverage": {
+        "G": {
+          "early": 0.054487,
+          "late": 0.044872
+        },
+        "difference_late_minus_early": -0.009615,
+        "per_seed": [
+          -0.015385,
+          -0.003846,
+          -0.009615
+        ],
+        "ci95": [
+          -0.026923,
+          0.00641
+        ],
+        "policy_difference_equals_dC_minus_dG": true
+      },
+      "accuracy": {
+        "base": {
+          "policy": 0.773077,
+          "forced": 0.530769,
+          "policy_per_seed": [
+            0.773077
+          ],
+          "forced_per_seed": [
+            0.530769
+          ]
+        },
+        "early": {
+          "policy": 0.896154,
+          "forced": 0.74359,
+          "policy_per_seed": [
+            0.890385,
+            0.892308,
+            0.905769
+          ],
+          "forced_per_seed": [
+            0.755769,
+            0.751923,
+            0.723077
+          ]
+        },
+        "late": {
+          "policy": 0.892308,
+          "forced": 0.861538,
+          "policy_per_seed": [
+            0.894231,
+            0.888462,
+            0.894231
+          ],
+          "forced_per_seed": [
+            0.863462,
+            0.853846,
+            0.867308
+          ]
+        }
+      }
+    }
+  },
+  "reversals": {
+    "ci95_frozen_run": {
+      "CTM matched: early-base": "point estimate only",
+      "CTM matched: late-base": "supported",
+      "CTM matched: late-early": "supported",
+      "Parity: early-base": "point estimate only",
+      "Parity: late-base": "supported",
+      "Parity: late-early": "supported",
+      "Ouro-1.4B: early-base": "supported",
+      "Ouro-1.4B: late-base": "same sign",
+      "Ouro-1.4B: late-early": "same sign",
+      "Ouro-2.6B: early-base": "same sign",
+      "Ouro-2.6B: late-base": "same sign",
+      "Ouro-2.6B: late-early": "point estimate only"
+    },
+    "bonferroni24": {
+      "CTM matched: early-base": "point estimate only",
+      "CTM matched: late-base": "supported",
+      "CTM matched: late-early": "supported",
+      "Parity: early-base": "point estimate only",
+      "Parity: late-base": "supported",
+      "Parity: late-early": "supported",
+      "Ouro-1.4B: early-base": "supported",
+      "Ouro-1.4B: late-base": "same sign",
+      "Ouro-1.4B: late-early": "same sign",
+      "Ouro-2.6B: early-base": "same sign",
+      "Ouro-2.6B: late-base": "same sign",
+      "Ouro-2.6B: late-early": "point estimate only"
+    }
+  }
+}

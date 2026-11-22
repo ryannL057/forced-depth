@@ -1,0 +1,861 @@
+{
+  "status": "post hoc, exploratory; held-out split",
+  "replicates": 20000,
+  "rng_seed": 20261120,
+  "families": {
+    "CTM matched": {
+      "training_depth": 75,
+      "arms": {
+        "base": {
+          "found_by_training_depth": 0.977667,
+          "found_only_after": 0.002667,
+          "found": 0.980333,
+          "found_only_after_per_seed": [
+            0.002667
+          ]
+        },
+        "early": {
+          "found_by_training_depth": 0.959222,
+          "found_only_after": 0.004,
+          "found": 0.963222,
+          "found_only_after_per_seed": [
+            0.004,
+            0.004667,
+            0.003333
+          ]
+        },
+        "late": {
+          "found_by_training_depth": 0.95,
+          "found_only_after": 0.003778,
+          "found": 0.953778,
+          "found_only_after_per_seed": [
+            0.003667,
+            0.003333,
+            0.004333
+          ]
+        }
+      },
+      "late_minus_early": {
+        "found_by_training_depth": {
+          "difference": -0.009222,
+          "per_seed": [
+            -0.011667,
+            -0.01,
+            -0.006
+          ],
+          "ci95": [
+            -0.015889,
+            -0.002778
+          ]
+        },
+        "found_only_after": {
+          "difference": -0.000222,
+          "per_seed": [
+            -0.000333,
+            -0.001333,
+            0.001
+          ],
+          "ci95": [
+            -0.002889,
+            0.002333
+          ]
+        },
+        "found": {
+          "difference": -0.009444,
+          "per_seed": [
+            -0.012,
+            -0.011333,
+            -0.005
+          ],
+          "ci95": [
+            -0.016333,
+            -0.003
+          ]
+        }
+      },
+      "departures": {
+        "base": {
+          "correct_at_training_depth": 0.959,
+          "left_the_answer_by_T": 0.840333,
+          "never_left": 0.118667,
+          "forced_accuracy": 0.132333,
+          "of_those_that_left_correct_again_at_T": 0.013487
+        },
+        "early": {
+          "correct_at_training_depth": 0.937778,
+          "left_the_answer_by_T": 0.811333,
+          "never_left": 0.126444,
+          "forced_accuracy": 0.135111,
+          "of_those_that_left_correct_again_at_T": 0.006984
+        },
+        "late": {
+          "correct_at_training_depth": 0.920111,
+          "left_the_answer_by_T": 0.054,
+          "never_left": 0.866111,
+          "forced_accuracy": 0.891111,
+          "of_those_that_left_correct_again_at_T": 0.325103
+        }
+      },
+      "persistence": {
+        "1": {
+          "early": 0.963222,
+          "late": 0.953778,
+          "difference": -0.009444,
+          "per_seed": [
+            -0.012,
+            -0.011333,
+            -0.005
+          ],
+          "ci95": [
+            -0.016333,
+            -0.002889
+          ]
+        },
+        "2": {
+          "early": 0.958111,
+          "late": 0.947111,
+          "difference": -0.011,
+          "per_seed": [
+            -0.013667,
+            -0.014,
+            -0.005333
+          ],
+          "ci95": [
+            -0.018667,
+            -0.003556
+          ]
+        },
+        "3": {
+          "early": 0.955111,
+          "late": 0.944444,
+          "difference": -0.010667,
+          "per_seed": [
+            -0.015333,
+            -0.014333,
+            -0.002333
+          ],
+          "ci95": [
+            -0.02,
+            -0.001333
+          ]
+        },
+        "5": {
+          "early": 0.949778,
+          "late": 0.938333,
+          "difference": -0.011444,
+          "per_seed": [
+            -0.017,
+            -0.016333,
+            -0.001
+          ],
+          "ci95": [
+            -0.021667,
+            -0.000556
+          ]
+        },
+        "10": {
+          "early": 0.923667,
+          "late": 0.931556,
+          "difference": 0.007889,
+          "per_seed": [
+            0.001333,
+            -0.003333,
+            0.025667
+          ],
+          "ci95": [
+            -0.007333,
+            0.025333
+          ]
+        },
+        "20": {
+          "early": 0.899889,
+          "late": 0.927333,
+          "difference": 0.027444,
+          "per_seed": [
+            0.018667,
+            0.012,
+            0.051667
+          ],
+          "ci95": [
+            0.008222,
+            0.051
+          ]
+        }
+      }
+    },
+    "Parity": {
+      "training_depth": 75,
+      "arms": {
+        "base": {
+          "found_by_training_depth": 0.999,
+          "found_only_after": 0.0005,
+          "found": 0.9995,
+          "found_only_after_per_seed": [
+            0.0005
+          ]
+        },
+        "early": {
+          "found_by_training_depth": 0.999,
+          "found_only_after": 0.0005,
+          "found": 0.9995,
+          "found_only_after_per_seed": [
+            0.0005,
+            0.0,
+            0.001
+          ]
+        },
+        "late": {
+          "found_by_training_depth": 0.665333,
+          "found_only_after": 0.3125,
+          "found": 0.977833,
+          "found_only_after_per_seed": [
+            0.3035,
+            0.2845,
+            0.3495
+          ]
+        }
+      },
+      "late_minus_early": {
+        "found_by_training_depth": {
+          "difference": -0.333667,
+          "per_seed": [
+            -0.307,
+            -0.342,
+            -0.352
+          ],
+          "ci95": [
+            -0.360667,
+            -0.304333
+          ]
+        },
+        "found_only_after": {
+          "difference": 0.312,
+          "per_seed": [
+            0.303,
+            0.2845,
+            0.3485
+          ],
+          "ci95": [
+            0.278996,
+            0.349
+          ]
+        },
+        "found": {
+          "difference": -0.021667,
+          "per_seed": [
+            -0.004,
+            -0.0575,
+            -0.0035
+          ],
+          "ci95": [
+            -0.055,
+            -0.002
+          ]
+        }
+      },
+      "departures": {
+        "base": {
+          "correct_at_training_depth": 0.9835,
+          "left_the_answer_by_T": 0.9835,
+          "never_left": 0.0,
+          "forced_accuracy": 0.0,
+          "of_those_that_left_correct_again_at_T": 0.0
+        },
+        "early": {
+          "correct_at_training_depth": 0.991333,
+          "left_the_answer_by_T": 0.990833,
+          "never_left": 0.0005,
+          "forced_accuracy": 0.001,
+          "of_those_that_left_correct_again_at_T": 0.000505
+        },
+        "late": {
+          "correct_at_training_depth": 0.443,
+          "left_the_answer_by_T": 0.230333,
+          "never_left": 0.212667,
+          "forced_accuracy": 0.844667,
+          "of_those_that_left_correct_again_at_T": 0.756874
+        }
+      },
+      "persistence": {
+        "1": {
+          "early": 0.9995,
+          "late": 0.977833,
+          "difference": -0.021667,
+          "per_seed": [
+            -0.004,
+            -0.0575,
+            -0.0035
+          ],
+          "ci95": [
+            -0.0555,
+            -0.002
+          ]
+        },
+        "2": {
+          "early": 0.9995,
+          "late": 0.969667,
+          "difference": -0.029833,
+          "per_seed": [
+            -0.004,
+            -0.081,
+            -0.0045
+          ],
+          "ci95": [
+            -0.077,
+            -0.002333
+          ]
+        },
+        "3": {
+          "early": 0.9995,
+          "late": 0.961667,
+          "difference": -0.037833,
+          "per_seed": [
+            -0.005,
+            -0.1025,
+            -0.006
+          ],
+          "ci95": [
+            -0.098,
+            -0.0035
+          ]
+        },
+        "5": {
+          "early": 0.9975,
+          "late": 0.950833,
+          "difference": -0.046667,
+          "per_seed": [
+            -0.004,
+            -0.1305,
+            -0.0055
+          ],
+          "ci95": [
+            -0.126,
+            -0.0025
+          ]
+        },
+        "10": {
+          "early": 0.8995,
+          "late": 0.933667,
+          "difference": 0.034167,
+          "per_seed": [
+            0.0905,
+            -0.0755,
+            0.0875
+          ],
+          "ci95": [
+            -0.07,
+            0.098167
+          ]
+        },
+        "20": {
+          "early": 0.352833,
+          "late": 0.915333,
+          "difference": 0.5625,
+          "per_seed": [
+            0.6405,
+            0.4225,
+            0.6245
+          ],
+          "ci95": [
+            0.4295,
+            0.6485
+          ]
+        }
+      }
+    },
+    "Ouro-1.4B": {
+      "training_depth": 4,
+      "arms": {
+        "base": {
+          "found_by_training_depth": 0.838462,
+          "found_only_after": 0.048077,
+          "found": 0.886538,
+          "found_only_after_per_seed": [
+            0.048077
+          ],
+          "reference_found_only_after": 0.046496,
+          "reference_found_only_after_per_seed": [
+            0.046496
+          ],
+          "answer_changes_after_training_depth_per_item": 0.934615,
+          "observed_minus_reference": 0.001581,
+          "observed_minus_reference_ci95": [
+            -0.012106,
+            0.015036
+          ]
+        },
+        "early": {
+          "found_by_training_depth": 0.921154,
+          "found_only_after": 0.034615,
+          "found": 0.955769,
+          "found_only_after_per_seed": [
+            0.028846,
+            0.036538,
+            0.038462
+          ],
+          "reference_found_only_after": 0.039972,
+          "reference_found_only_after_per_seed": [
+            0.033935,
+            0.04205,
+            0.043933
+          ],
+          "answer_changes_after_training_depth_per_item": 2.376923,
+          "observed_minus_reference": -0.005357,
+          "observed_minus_reference_ci95": [
+            -0.013705,
+            0.002282
+          ]
+        },
+        "late": {
+          "found_by_training_depth": 0.923077,
+          "found_only_after": 0.011538,
+          "found": 0.934615,
+          "found_only_after_per_seed": [
+            0.013462,
+            0.013462,
+            0.007692
+          ],
+          "reference_found_only_after": 0.013828,
+          "reference_found_only_after_per_seed": [
+            0.01827,
+            0.013554,
+            0.009659
+          ],
+          "answer_changes_after_training_depth_per_item": 0.482692,
+          "observed_minus_reference": -0.002289,
+          "observed_minus_reference_ci95": [
+            -0.007734,
+            0.002298
+          ]
+        }
+      },
+      "late_minus_early": {
+        "found_by_training_depth": {
+          "difference": 0.001923,
+          "per_seed": [
+            -0.001923,
+            -0.001923,
+            0.009615
+          ],
+          "ci95": [
+            -0.014103,
+            0.016667
+          ]
+        },
+        "found_only_after": {
+          "difference": -0.023077,
+          "per_seed": [
+            -0.015385,
+            -0.023077,
+            -0.030769
+          ],
+          "ci95": [
+            -0.03976,
+            -0.007051
+          ]
+        },
+        "found": {
+          "difference": -0.021154,
+          "per_seed": [
+            -0.017308,
+            -0.025,
+            -0.021154
+          ],
+          "ci95": [
+            -0.036538,
+            -0.005769
+          ]
+        },
+        "reference_found_only_after": {
+          "difference": -0.026145,
+          "per_seed": [
+            -0.015665,
+            -0.028496,
+            -0.034274
+          ]
+        }
+      },
+      "walk": {
+        "base": {
+          "accuracy_at_training_depth": 0.767308,
+          "answer_changes_per_item": 0.934615,
+          "observed_forced_accuracy": 0.509615,
+          "random_walk_prediction": 0.480983,
+          "observed_minus_prediction": 0.028632,
+          "observed_minus_prediction_per_seed": [
+            0.028632
+          ],
+          "observed_minus_prediction_ci95": [
+            0.00714,
+            0.051
+          ]
+        },
+        "early": {
+          "accuracy_at_training_depth": 0.853846,
+          "answer_changes_per_item": 2.376923,
+          "observed_forced_accuracy": 0.398718,
+          "random_walk_prediction": 0.360575,
+          "observed_minus_prediction": 0.038143,
+          "observed_minus_prediction_per_seed": [
+            0.048174,
+            0.026051,
+            0.040205
+          ],
+          "observed_minus_prediction_ci95": [
+            0.012299,
+            0.064704
+          ]
+        },
+        "late": {
+          "accuracy_at_training_depth": 0.857692,
+          "answer_changes_per_item": 0.482692,
+          "observed_forced_accuracy": 0.794872,
+          "random_walk_prediction": 0.767163,
+          "observed_minus_prediction": 0.027709,
+          "observed_minus_prediction_per_seed": [
+            0.026307,
+            0.030661,
+            0.02616
+          ],
+          "observed_minus_prediction_ci95": [
+            0.014842,
+            0.041056
+          ]
+        }
+      },
+      "persistence": {
+        "1": {
+          "early": 0.955769,
+          "late": 0.934615,
+          "difference": -0.021154,
+          "per_seed": [
+            -0.017308,
+            -0.025,
+            -0.021154
+          ],
+          "ci95": [
+            -0.036538,
+            -0.005769
+          ]
+        },
+        "2": {
+          "early": 0.937821,
+          "late": 0.908333,
+          "difference": -0.029487,
+          "per_seed": [
+            -0.028846,
+            -0.032692,
+            -0.026923
+          ],
+          "ci95": [
+            -0.046154,
+            -0.013462
+          ]
+        },
+        "3": {
+          "early": 0.912821,
+          "late": 0.891026,
+          "difference": -0.021795,
+          "per_seed": [
+            -0.017308,
+            -0.023077,
+            -0.025
+          ],
+          "ci95": [
+            -0.040385,
+            -0.003846
+          ]
+        },
+        "5": {
+          "early": 0.874359,
+          "late": 0.883333,
+          "difference": 0.008974,
+          "per_seed": [
+            0.007692,
+            0.017308,
+            0.001923
+          ],
+          "ci95": [
+            -0.012821,
+            0.030769
+          ]
+        },
+        "10": {
+          "early": 0.807692,
+          "late": 0.846154,
+          "difference": 0.038462,
+          "per_seed": [
+            0.030769,
+            0.044231,
+            0.040385
+          ],
+          "ci95": [
+            0.015385,
+            0.063462
+          ]
+        },
+        "20": {
+          "early": 0.455128,
+          "late": 0.805128,
+          "difference": 0.35,
+          "per_seed": [
+            0.296154,
+            0.390385,
+            0.363462
+          ],
+          "ci95": [
+            0.288462,
+            0.408974
+          ]
+        }
+      }
+    },
+    "Ouro-2.6B": {
+      "training_depth": 4,
+      "arms": {
+        "base": {
+          "found_by_training_depth": 0.836538,
+          "found_only_after": 0.069231,
+          "found": 0.905769,
+          "found_only_after_per_seed": [
+            0.069231
+          ],
+          "reference_found_only_after": 0.055086,
+          "reference_found_only_after_per_seed": [
+            0.055086
+          ],
+          "answer_changes_after_training_depth_per_item": 1.032692,
+          "observed_minus_reference": 0.014145,
+          "observed_minus_reference_ci95": [
+            0.001862,
+            0.026506
+          ]
+        },
+        "early": {
+          "found_by_training_depth": 0.932692,
+          "found_only_after": 0.017949,
+          "found": 0.950641,
+          "found_only_after_per_seed": [
+            0.019231,
+            0.017308,
+            0.017308
+          ],
+          "reference_found_only_after": 0.018993,
+          "reference_found_only_after_per_seed": [
+            0.017047,
+            0.01908,
+            0.020853
+          ],
+          "answer_changes_after_training_depth_per_item": 0.53141,
+          "observed_minus_reference": -0.001045,
+          "observed_minus_reference_ci95": [
+            -0.009549,
+            0.007117
+          ]
+        },
+        "late": {
+          "found_by_training_depth": 0.925,
+          "found_only_after": 0.012179,
+          "found": 0.937179,
+          "found_only_after_per_seed": [
+            0.019231,
+            0.011538,
+            0.005769
+          ],
+          "reference_found_only_after": 0.010322,
+          "reference_found_only_after_per_seed": [
+            0.014198,
+            0.010977,
+            0.00579
+          ],
+          "answer_changes_after_training_depth_per_item": 0.180769,
+          "observed_minus_reference": 0.001858,
+          "observed_minus_reference_ci95": [
+            -0.003527,
+            0.007629
+          ]
+        }
+      },
+      "late_minus_early": {
+        "found_by_training_depth": {
+          "difference": -0.007692,
+          "per_seed": [
+            -0.011538,
+            -0.001923,
+            -0.009615
+          ],
+          "ci95": [
+            -0.020513,
+            0.004487
+          ]
+        },
+        "found_only_after": {
+          "difference": -0.005769,
+          "per_seed": [
+            0.0,
+            -0.005769,
+            -0.011538
+          ],
+          "ci95": [
+            -0.017949,
+            0.00641
+          ]
+        },
+        "found": {
+          "difference": -0.013462,
+          "per_seed": [
+            -0.011538,
+            -0.007692,
+            -0.021154
+          ],
+          "ci95": [
+            -0.028846,
+            0.0
+          ]
+        },
+        "reference_found_only_after": {
+          "difference": -0.008672,
+          "per_seed": [
+            -0.002849,
+            -0.008104,
+            -0.015063
+          ]
+        }
+      },
+      "walk": {
+        "base": {
+          "accuracy_at_training_depth": 0.788462,
+          "answer_changes_per_item": 1.032692,
+          "observed_forced_accuracy": 0.530769,
+          "random_walk_prediction": 0.498395,
+          "observed_minus_prediction": 0.032374,
+          "observed_minus_prediction_per_seed": [
+            0.032374
+          ],
+          "observed_minus_prediction_ci95": [
+            0.009903,
+            0.05547
+          ]
+        },
+        "early": {
+          "accuracy_at_training_depth": 0.896154,
+          "answer_changes_per_item": 0.53141,
+          "observed_forced_accuracy": 0.74359,
+          "random_walk_prediction": 0.710703,
+          "observed_minus_prediction": 0.032887,
+          "observed_minus_prediction_per_seed": [
+            0.021143,
+            0.052437,
+            0.025079
+          ],
+          "observed_minus_prediction_ci95": [
+            0.013214,
+            0.056149
+          ]
+        },
+        "late": {
+          "accuracy_at_training_depth": 0.888462,
+          "answer_changes_per_item": 0.180769,
+          "observed_forced_accuracy": 0.861538,
+          "random_walk_prediction": 0.843856,
+          "observed_minus_prediction": 0.017682,
+          "observed_minus_prediction_per_seed": [
+            0.018703,
+            0.022515,
+            0.011828
+          ],
+          "observed_minus_prediction_ci95": [
+            0.007286,
+            0.029143
+          ]
+        }
+      },
+      "persistence": {
+        "1": {
+          "early": 0.950641,
+          "late": 0.937179,
+          "difference": -0.013462,
+          "per_seed": [
+            -0.011538,
+            -0.007692,
+            -0.021154
+          ],
+          "ci95": [
+            -0.028205,
+            0.0
+          ]
+        },
+        "2": {
+          "early": 0.940385,
+          "late": 0.923077,
+          "difference": -0.017308,
+          "per_seed": [
+            -0.009615,
+            -0.017308,
+            -0.025
+          ],
+          "ci95": [
+            -0.033974,
+            -0.001282
+          ]
+        },
+        "3": {
+          "early": 0.929487,
+          "late": 0.912821,
+          "difference": -0.016667,
+          "per_seed": [
+            -0.007692,
+            -0.017308,
+            -0.025
+          ],
+          "ci95": [
+            -0.033974,
+            0.0
+          ]
+        },
+        "5": {
+          "early": 0.921795,
+          "late": 0.904487,
+          "difference": -0.017308,
+          "per_seed": [
+            -0.009615,
+            -0.015385,
+            -0.026923
+          ],
+          "ci95": [
+            -0.034615,
+            0.0
+          ]
+        },
+        "10": {
+          "early": 0.887179,
+          "late": 0.894872,
+          "difference": 0.007692,
+          "per_seed": [
+            0.001923,
+            0.036538,
+            -0.015385
+          ],
+          "ci95": [
+            -0.019872,
+            0.038462
+          ]
+        },
+        "20": {
+          "early": 0.798077,
+          "late": 0.861538,
+          "difference": 0.063462,
+          "per_seed": [
+            0.040385,
+            0.125,
+            0.025
+          ],
+          "ci95": [
+            0.017308,
+            0.122436
+          ]
+        }
+      }
+    }
+  }
+}

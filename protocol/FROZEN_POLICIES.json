@@ -1,0 +1,376 @@
+{
+  "source": "inspected split only; full-sample winner per arm and training seed",
+  "tie_break": "first maximum in the order executed depth, then rule",
+  "families": {
+    "CTM matched": {
+      "policy_order": [
+        "terminal@75",
+        "history@75",
+        "terminal@200",
+        "history@200",
+        "terminal@400",
+        "history@400",
+        "terminal@800",
+        "history@800"
+      ],
+      "forced_policy": "terminal@400",
+      "arms": {
+        "base": {
+          "seeds": [
+            null
+          ],
+          "policy": [
+            "history@75"
+          ],
+          "policy_index": [
+            1
+          ],
+          "inspected_accuracy": [
+            0.963
+          ],
+          "inspected_forced_accuracy": [
+            0.148
+          ]
+        },
+        "early": {
+          "seeds": [
+            42,
+            1042,
+            2042
+          ],
+          "policy": [
+            "terminal@75",
+            "history@75",
+            "history@75"
+          ],
+          "policy_index": [
+            0,
+            1,
+            1
+          ],
+          "inspected_accuracy": [
+            0.944,
+            0.943,
+            0.951
+          ],
+          "inspected_forced_accuracy": [
+            0.157,
+            0.152,
+            0.144
+          ]
+        },
+        "late": {
+          "seeds": [
+            42,
+            1042,
+            2042
+          ],
+          "policy": [
+            "history@75",
+            "history@75",
+            "terminal@75"
+          ],
+          "policy_index": [
+            1,
+            1,
+            0
+          ],
+          "inspected_accuracy": [
+            0.935,
+            0.928,
+            0.934
+          ],
+          "inspected_forced_accuracy": [
+            0.894,
+            0.88,
+            0.893
+          ]
+        }
+      },
+      "n_items_inspected": 1000
+    },
+    "Parity": {
+      "policy_order": [
+        "terminal@75",
+        "history@75",
+        "terminal@150",
+        "history@150",
+        "terminal@200",
+        "history@200",
+        "terminal@400",
+        "history@400",
+        "terminal@800",
+        "history@800"
+      ],
+      "forced_policy": "terminal@150",
+      "arms": {
+        "base": {
+          "seeds": [
+            null
+          ],
+          "policy": [
+            "history@75"
+          ],
+          "policy_index": [
+            1
+          ],
+          "inspected_accuracy": [
+            0.9995
+          ],
+          "inspected_forced_accuracy": [
+            0.0005
+          ]
+        },
+        "early": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "policy": [
+            "history@75",
+            "history@75",
+            "history@75"
+          ],
+          "policy_index": [
+            1,
+            1,
+            1
+          ],
+          "inspected_accuracy": [
+            0.999,
+            0.9995,
+            0.999
+          ],
+          "inspected_forced_accuracy": [
+            0.0,
+            0.0005,
+            0.0005
+          ]
+        },
+        "late": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "policy": [
+            "terminal@150",
+            "terminal@150",
+            "terminal@150"
+          ],
+          "policy_index": [
+            2,
+            2,
+            2
+          ],
+          "inspected_accuracy": [
+            0.964,
+            0.5795,
+            0.9645
+          ],
+          "inspected_forced_accuracy": [
+            0.964,
+            0.5795,
+            0.9645
+          ]
+        }
+      },
+      "n_items_inspected": 2000
+    },
+    "Ouro-1.4B": {
+      "policy_order": [
+        "terminal@1",
+        "gate@1",
+        "margin@1",
+        "terminal@2",
+        "gate@2",
+        "margin@2",
+        "terminal@4",
+        "gate@4",
+        "margin@4",
+        "terminal@8",
+        "gate@8",
+        "margin@8",
+        "terminal@16",
+        "gate@16",
+        "margin@16",
+        "terminal@32",
+        "gate@32",
+        "margin@32"
+      ],
+      "forced_policy": "terminal@32",
+      "arms": {
+        "base": {
+          "seeds": [
+            null
+          ],
+          "policy": [
+            "gate@8"
+          ],
+          "policy_index": [
+            10
+          ],
+          "inspected_accuracy": [
+            0.767578
+          ],
+          "inspected_forced_accuracy": [
+            0.5
+          ]
+        },
+        "early": {
+          "seeds": [
+            20260821,
+            20260822,
+            20260823
+          ],
+          "policy": [
+            "terminal@4",
+            "terminal@4",
+            "terminal@4"
+          ],
+          "policy_index": [
+            6,
+            6,
+            6
+          ],
+          "inspected_accuracy": [
+            0.861328,
+            0.851562,
+            0.861328
+          ],
+          "inspected_forced_accuracy": [
+            0.453125,
+            0.396484,
+            0.427734
+          ]
+        },
+        "late": {
+          "seeds": [
+            20260821,
+            20260822,
+            20260823
+          ],
+          "policy": [
+            "terminal@8",
+            "terminal@4",
+            "terminal@4"
+          ],
+          "policy_index": [
+            9,
+            6,
+            6
+          ],
+          "inspected_accuracy": [
+            0.845703,
+            0.857422,
+            0.859375
+          ],
+          "inspected_forced_accuracy": [
+            0.816406,
+            0.792969,
+            0.816406
+          ]
+        }
+      },
+      "n_items_inspected": 512
+    },
+    "Ouro-2.6B": {
+      "policy_order": [
+        "terminal@1",
+        "gate@1",
+        "margin@1",
+        "terminal@2",
+        "gate@2",
+        "margin@2",
+        "terminal@4",
+        "gate@4",
+        "margin@4",
+        "terminal@8",
+        "gate@8",
+        "margin@8",
+        "terminal@16",
+        "gate@16",
+        "margin@16",
+        "terminal@32",
+        "gate@32",
+        "margin@32"
+      ],
+      "forced_policy": "terminal@32",
+      "arms": {
+        "base": {
+          "seeds": [
+            null
+          ],
+          "policy": [
+            "gate@8"
+          ],
+          "policy_index": [
+            10
+          ],
+          "inspected_accuracy": [
+            0.806641
+          ],
+          "inspected_forced_accuracy": [
+            0.542969
+          ]
+        },
+        "early": {
+          "seeds": [
+            20260821,
+            20260822,
+            20260823
+          ],
+          "policy": [
+            "terminal@4",
+            "terminal@4",
+            "gate@8"
+          ],
+          "policy_index": [
+            6,
+            6,
+            10
+          ],
+          "inspected_accuracy": [
+            0.886719,
+            0.896484,
+            0.904297
+          ],
+          "inspected_forced_accuracy": [
+            0.763672,
+            0.712891,
+            0.710938
+          ]
+        },
+        "late": {
+          "seeds": [
+            20260821,
+            20260822,
+            20260823
+          ],
+          "policy": [
+            "gate@8",
+            "gate@8",
+            "terminal@8"
+          ],
+          "policy_index": [
+            10,
+            10,
+            9
+          ],
+          "inspected_accuracy": [
+            0.888672,
+            0.894531,
+            0.888672
+          ],
+          "inspected_forced_accuracy": [
+            0.847656,
+            0.847656,
+            0.839844
+          ]
+        }
+      },
+      "n_items_inspected": 512
+    }
+  }
+}
