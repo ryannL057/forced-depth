@@ -31,35 +31,7 @@ The prefixes `base`, `early` and `late` denote the unmodified checkpoint and the
 
 To recover a policy's correctness, index the trajectory at its read depth minus one. An item counts toward coverage at depth *T* if any of its first *T* correctness entries is true.
 
-The [maze notebook](../examples/one_maze.ipynb) reads these arrays for one held-out item and plots the ticks at which each model gives the correct route ([sample plot](../examples/one_maze.png)).
-
-## Before training another model
-
-How much accuracy could a different output policy recover? Section 3.6 of the paper uses two gaps to answer that question. This example measures both for the unmodified CTM on 1,000 validation mazes. Run it from the repository root.
-
-```python
-import numpy as np
-
-with np.load("data/validation/mazes.npz") as run:
-    correct = run["base_correct"][0]  # items × ticks, starting at tick 1
-    column = run["policy_names"].tolist().index("history@75")
-    read_tick = run["base_read_depth"][0, :, column]
-
-depth = 400
-at_depth = correct[:, depth - 1].mean()
-by_depth = correct[:, :depth].any(axis=1).mean()
-by_end = correct.any(axis=1).mean()
-returned = correct[np.arange(len(correct)), read_tick - 1].mean()
-
-print(f"Drift gap D({depth}) = {100 * (by_depth - at_depth):.1f} percentage points")
-print(f"Readout headroom H = {100 * (by_end - returned):.1f} percentage points")
-```
-
-The *drift gap* is 83.0 percentage points. By tick 400, the model has produced a correct route for 978 mazes and is still correct on 148. Those 830 mazes are the most that any policy stopping by tick 400 could recover over reading tick 400 itself.
-
-The *readout headroom* is 1.5 percentage points. Across all 800 ticks the model finds 978 solutions, and its policy returns 963. A training change can add at most 15 solves on these items unless it increases coverage.
-
-For another model, supply a correctness array with one row per validation item and one column per depth. Set `read_tick` to the one-based depth of the answer the policy returns for each item, and `depth` to the fixed depth you want to score.
+The [maze notebook](../examples/one_maze.ipynb) reads these arrays for one held-out item and plots the ticks at which each model gives the correct route ([sample plot](../examples/one_maze.png)). The [diagnostic example](../README.md#check-your-own-model) in the main README reads the validation maze file for the unmodified CTM.
 
 ## Protocol records
 
