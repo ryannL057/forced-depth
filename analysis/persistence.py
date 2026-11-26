@@ -2,10 +2,9 @@
 
 import numpy as np
 
-from .data import ARMS, FROZEN
+from .data import ARMS, FROZEN, TRAINING_DEPTH
 
 
-TRAINING_DEPTH = {'CTM matched': 75, 'Parity': 75, 'Ouro-1.4B': 4, 'Ouro-2.6B': 4}
 RUN_LENGTHS = (1, 2, 3, 5, 10, 20)
 REPLICATES, BATCH, RNG_SEED = 20_000, 2_000, 20261120
 

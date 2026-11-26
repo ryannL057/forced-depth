@@ -8,6 +8,8 @@ from matplotlib.ticker import FixedLocator
 from matplotlib.transforms import ScaledTranslation
 import numpy as np
 
+from .data import TRAINING_DEPTH
+
 
 TEXT_WIDTH_PT = 449.59
 HEIGHT_MM = 46
@@ -64,6 +66,10 @@ def plot_depths(curves, numbers, folder):
             if len(acc) > 1:
                 ax.fill_between(depth, acc.min(axis=0), acc.max(axis=0), color=color, alpha=.20, lw=0, zorder=2)
             ax.plot(depth, mean[arm], color=color, lw=lw, ls=ls, zorder=3 if arm == 'base' else 4)
+        training_depth = TRAINING_DEPTH[name]
+        ax.axvline(training_depth, color='#c2c2c2', lw=.6, ls='--', zorder=1)
+        ax.text(training_depth, .085, 'train', transform=ax.get_xaxis_transform(), ha='center', va='center',
+                fontsize=6.5, color='#666666', bbox=dict(fc='white', ec='none', pad=.6), zorder=6)
         # the forced depth, and the gain that forced-depth accuracy reports there
         ax.axvline(T, color='#9a9a9a', lw=.6, ls=(0, (1, 2)), zorder=1)
         ax.annotate('', xy=(T, mean['late'][T - 1]), xytext=(T, mean['early'][T - 1]), zorder=7,

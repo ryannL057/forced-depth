@@ -16,6 +16,7 @@ FILES = {
     "Ouro-2.6B": "ouro-2.6b.npz",
 }
 ARMS = ("base", "early", "late")
+TRAINING_DEPTH = {"CTM matched": 75, "Parity": 75, "Ouro-1.4B": 4, "Ouro-2.6B": 4}
 
 
 def load(split):

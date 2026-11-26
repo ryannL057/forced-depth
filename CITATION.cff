@@ -8,6 +8,7 @@ authors:
   - family-names: Xu
     given-names: Zenglin
 license: Apache-2.0
+repository-code: "https://github.com/ryannL057/forced-depth"
 preferred-citation:
   type: conference-paper
   title: "Forced-Depth Accuracy Can Reverse the Verdict on Training Changes in Looped Models"
