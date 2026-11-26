@@ -69,7 +69,7 @@ To check another model, supply a correctness array with one row per validation i
 
 ## What is in this repository
 
-Reproducing the results runs no model and needs no GPU, because `reproduce.py` scores the eight trace files in `data/`. The 26 checkpoints that produced them are identified by SHA-256 in `protocol/CHECKPOINTS.sha256`, and Table 1 of the paper and Section S1 of the supplement give their training configurations.
+Reproducing the results runs no model and needs no GPU, because `reproduce.py` scores the eight trace files in `data/`. The 26 checkpoints that produced them are identified by SHA-256 in `protocol/CHECKPOINTS.sha256`. Their training configurations are given in Section 2.2 and Table 1 of the paper and in the supplement.
 
 | Path | Contents |
 | --- | --- |
