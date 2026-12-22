@@ -10,11 +10,13 @@ require before the maze `reserve` split is opened.
 
 ## Why
 
-ICAART 2027 paper #95 was accepted as a short paper. Reviewer 1 wrote that
-repeated split-half evaluation on previously inspected data cannot give
-independent confirmation of the policy-selection results, asked for a separate
-validation set and an untouched test set, and asked for more training seeds,
-"particularly for parity, which currently relies on a single run".
+*(Public copy: the opening paragraph of this section was reworded after the
+freeze. The rest of the file is as frozen.)*
+
+Repeated split-half evaluation on previously inspected data cannot give
+independent confirmation of the policy-selection results. This run therefore
+uses a separate validation set and an untouched test set, and adds training
+seeds for parity, which relied on a single run in the submitted paper.
 
 The inspected split now serves as the validation set: each model's policy is
 chosen there and then fixed. The held-out items below are the test set and are
