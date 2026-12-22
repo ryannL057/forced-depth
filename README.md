@@ -2,7 +2,7 @@
 
 Ruian Lei (University of Electronic Science and Technology of China) and Zenglin Xu (Fudan University) · ICAART 2027
 
-[Paper](paper/paper.pdf) · [Supplement](paper/supplement.pdf) · [Data](data/README.md) · [Evaluation protocol](protocol/PROTOCOL_FROZEN_HELDOUT_20261116.md) · [Check your own model](#check-your-own-model) · [Citation](#citation)
+[Paper](paper/paper.pdf) · [Supplement](paper/supplement.pdf) · [Data](data/README.md) · [Training code](training/README.md) · [Evaluation protocol](protocol/PROTOCOL_FROZEN_HELDOUT_20261116.md) · [Check your own model](#check-your-own-model) · [Citation](#citation)
 
 Our maze solver is a Continuous Thought Machine (CTM). It proposes a route after every update, or tick. Moving the training loss to later ticks helped it keep correct routes for longer. On 3,000 held-out mazes, this raised accuracy at tick 400 by 75.6 percentage points. When each model could return an earlier route using a rule chosen on validation mazes, the same training change lowered accuracy by 1.4 points.
 
@@ -10,7 +10,7 @@ Our maze solver is a Continuous Thought Machine (CTM). It proposes a route after
 
 Curves show mean held-out accuracy at each depth, with the range across seeds shaded. The dashed vertical line marks the original training depth. The arrow at the dotted line shows the gain from late supervision at the forced depth *T*. Each dot shows how far a selected policy runs and how often it returns a correct answer for one training seed.
 
-This repository holds the per-item outputs and analysis code behind the paper's held-out results, the protocol fixed before the held-out run, and a guide to running the paper's diagnostic on your own model.
+This repository holds the per-item outputs and analysis code behind the paper's held-out results, the protocol fixed before the held-out run, the fine-tuning code for the Ouro models, and a guide to running the paper's diagnostic on your own model.
 
 ## Reproduce the results
 
@@ -37,7 +37,7 @@ For each of the first four comparisons, we fine-tuned a checkpoint twice, with s
 
 `python reproduce.py --full` recomputes and checks all five JSON records against `paper/results/`, then writes the table rows and figures to `output/`. It takes two to three minutes. To redraw just Figure 1 and Figure S1 from the saved estimates, run `python reproduce.py --figures`.
 
-The scripts and examples were tested with Python 3.9.21, NumPy 1.24.0 and Matplotlib 3.6.3, and with Python 3.12.13, NumPy 2.5.5 and Matplotlib 3.11.2.
+`reproduce.py` and the examples were tested with Python 3.9.21, NumPy 1.24.0 and Matplotlib 3.6.3, and with Python 3.12.13, NumPy 2.5.5 and Matplotlib 3.11.2.
 
 ## Check your own model
 
@@ -69,12 +69,13 @@ To check another model, supply a correctness array with one row per validation i
 
 ## What is in this repository
 
-Reproducing the results runs no model and needs no GPU, because `reproduce.py` scores the eight trace files in `data/`. The 26 checkpoints that produced them are identified by SHA-256 in `protocol/CHECKPOINTS.sha256`. Their training configurations are given in Section 2.2 and Table 1 of the paper and in the supplement.
+Reproducing the results runs no model and needs no GPU, because `reproduce.py` scores the eight trace files in `data/`. The 26 checkpoints that produced them are identified by SHA-256 in `protocol/CHECKPOINTS.sha256`. Their training configurations are given in Section 2.2 and Table 1 of the paper and in the supplement. To train the Ouro models yourself, use the scripts in [`training/`](training/README.md).
 
 | Path | Contents |
 | --- | --- |
 | `reproduce.py`, `analysis/` | Scoring, bootstrap intervals, tables and figures |
 | `data/` | Per-item evaluation traces for validation and held-out items, and the archive of the earlier validation study ([layout](data/README.md)) |
+| `training/` | LoRA fine-tuning and per-loop evaluation for the Ouro models ([commands](training/README.md)) |
 | `protocol/` | Held-out protocol, frozen policies and checkpoint hashes, fixed on 16 November 2026 before any held-out item was evaluated |
 | `paper/` | Paper, supplement, Figure 1 and the result records that the script checks against |
 | [examples/one_maze.ipynb](examples/one_maze.ipynb) | Follow one maze through 800 ticks, or open the notebook in Jupyter to try another |
@@ -97,8 +98,8 @@ If you use the traces, the analysis code or the diagnostic, please cite the pape
 
 ## License and credits
 
-The analysis code and the eight per-item trace files are released under the [Apache 2.0 license](LICENSE). The archive of the earlier study includes the upstream license for its CTM source snapshots.
+The code and the eight per-item trace files are released under the [Apache 2.0 license](LICENSE). The archive of the earlier study includes the upstream license for its CTM source snapshots.
 
-The maze model starts from Sakana AI's [Continuous Thought Machines](https://github.com/SakanaAI/continuous-thought-machines) checkpoint, and the Ouro comparisons start from the public [Ouro-1.4B](https://huggingface.co/ByteDance/Ouro-1.4B) and [Ouro-2.6B](https://huggingface.co/ByteDance/Ouro-2.6B) models, evaluated on [ARC-Easy](https://huggingface.co/datasets/allenai/ai2_arc). We trained the parity CTM from scratch on generated sequences.
+The maze model starts from Sakana AI's [Continuous Thought Machines](https://github.com/SakanaAI/continuous-thought-machines) checkpoint, and the Ouro comparisons start from the public [Ouro-1.4B](https://huggingface.co/ByteDance/Ouro-1.4B) and [Ouro-2.6B](https://huggingface.co/ByteDance/Ouro-2.6B) models, fine-tuned and evaluated on [ARC-Easy](https://huggingface.co/datasets/allenai/ai2_arc). We trained the parity CTM from scratch on generated sequences.
 
 Questions and bug reports are welcome as GitHub issues.
