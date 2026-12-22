@@ -69,7 +69,7 @@ To check another model, supply a correctness array with one row per validation i
 
 ## What is in this repository
 
-Reproducing the results runs no model and needs no GPU, because `reproduce.py` scores the eight trace files in `data/`. The 26 checkpoints that produced them are identified by SHA-256 in `protocol/CHECKPOINTS.sha256`. Their training configurations are given in Section 2.2 and Table 1 of the paper and in the supplement. To train the Ouro models yourself, use the scripts in [`training/`](training/README.md).
+Reproducing the results runs no model and needs no GPU, because `reproduce.py` scores the eight trace files in `data/`. The 26 checkpoints that produced them are identified by SHA-256 in `protocol/CHECKPOINTS.sha256`. Their training configurations are given in Section 2.2 and Table 1 of the paper and in the supplement. To train the Ouro models yourself or to score the paper's 12 Ouro adapters, see [`training/`](training/README.md).
 
 | Path | Contents |
 | --- | --- |
@@ -98,7 +98,7 @@ If you use the traces, the analysis code or the diagnostic, please cite the pape
 
 ## License and credits
 
-The code and the eight per-item trace files are released under the [Apache 2.0 license](LICENSE). The archive of the earlier study includes the upstream license for its CTM source snapshots.
+The code, the eight per-item trace files and the Ouro adapters are released under the [Apache 2.0 license](LICENSE). The archive of the earlier study includes the upstream license for its CTM source snapshots.
 
 The maze model starts from Sakana AI's [Continuous Thought Machines](https://github.com/SakanaAI/continuous-thought-machines) checkpoint, and the Ouro comparisons start from the public [Ouro-1.4B](https://huggingface.co/ByteDance/Ouro-1.4B) and [Ouro-2.6B](https://huggingface.co/ByteDance/Ouro-2.6B) models, fine-tuned and evaluated on [ARC-Easy](https://huggingface.co/datasets/allenai/ai2_arc). We trained the parity CTM from scratch on generated sequences.
 

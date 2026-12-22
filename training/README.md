@@ -28,6 +28,15 @@ The paper's adapters for this seed give the following held-out accuracy.
 
 The two models are nearly level after loops 4 and 8 and 40 points apart after loop 32.
 
+## Trained adapters
+
+The 12 Ouro adapters used in the paper are in the [`ouro-adapters` release](https://github.com/ryannL057/forced-depth/releases/tag/ouro-adapters). This scores one of them without any training.
+
+```bash
+curl -L --create-dirs -o output/ouro-1.4b-late-20260821.pt https://github.com/ryannL057/forced-depth/releases/download/ouro-adapters/ouro-1.4b-late-20260821.pt
+python training/evaluate.py --adapter output/ouro-1.4b-late-20260821.pt
+```
+
 ## Loss placement
 
 Both placements send gradients through four loops, loops 1 to 4 for early supervision and loops 29 to 32 for late supervision. Loops 1 to 28 of a late run carry no gradients. In the paper's early runs, the model also executed loops 5 to 32 so that both arms did the same amount of computation. Those loops come after the loss and cannot change it, so this script leaves them out.
